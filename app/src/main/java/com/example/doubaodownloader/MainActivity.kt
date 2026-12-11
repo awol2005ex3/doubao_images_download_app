@@ -150,7 +150,7 @@ private fun App(viewModel: MainViewModel, onLogin: () -> Unit) {
     }
 
     if (selected != null) {
-        ModalBottomSheet(onDismissRequest = { viewModel.selectConversation(selected!!) }, sheetState = sheetState) {
+        ModalBottomSheet(onDismissRequest = { viewModel.deselectConversation() }, sheetState = sheetState) {
             ImageSheet(
                 images = images,
                 download = download,

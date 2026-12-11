@@ -116,6 +116,12 @@ class MainViewModel(
         DownloadService.start(context, payloadFile.absolutePath)
     }
 
+    fun deselectConversation() {
+        _selected.value = null
+        _images.value = LoadState.Idle
+        _download.value = LoadState.Idle
+    }
+
     fun cancelDownload() {
         DownloadService.instance?.cancelDownload()
     }
